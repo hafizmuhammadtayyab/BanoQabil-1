@@ -19,10 +19,11 @@ nav{
   align-items: center;
   height: 12vh;
   width: 100%;
-  box-shadow: 5px 5px rgba(0, 0, 0, 0.404);
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.404);
   color: black;
   font-size: 2.1rem;
   text-shadow: 1px 1px #780000;
+  position: fixed;
 }
 #logo{
   height:50px ;

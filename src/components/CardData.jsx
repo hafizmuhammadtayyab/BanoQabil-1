@@ -59,7 +59,7 @@ export default function CardData(){
                 }
             ];
         return(
-            <>
+            <div id="services"> 
                 <h2 className="courses"><i>Courses</i></h2>
                 <div className="card-app ">
                     {
@@ -70,6 +70,6 @@ export default function CardData(){
                     })
                     }
                 </div>
-            </>
+            </div>
         )
 }
